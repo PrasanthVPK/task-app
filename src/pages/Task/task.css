@@ -1,0 +1,15 @@
+.status-filter {
+  padding: 5px;
+  border-radius: 5px;
+  width: 150px;
+  background-color: #73cecc;
+  border: none;
+}
+
+.date-filter {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid;
+  background-color: #73cecc;
+  border: none;
+}
